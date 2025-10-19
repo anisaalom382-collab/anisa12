@@ -1,0 +1,229 @@
+:root {
+    --font-family:"poppins",sans-serif;
+    --second-family: "PT Sans", sans-serif;
+    --third-family:"potta One", sans-serif;
+}
+body{
+    font-family: var(--font-family);
+}
+#nav ul li a{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 200%;
+    color: #353535;
+    padding: 18px 23px;
+    text-transform: uppercase !important;
+    position: relative;
+}
+#nav ul li a::after{
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: #353535;
+    left: 0;
+    bottom: 0;
+    visibility: hidden;
+    opacity: 0;
+}
+#nav ul li a:hover::after{
+    visibility: visible;
+    opacity: 1;
+    width: 100%;
+    transition: 0.3s;
+}
+#banner h4{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 24px;
+    color: #353535;
+}
+#banner{
+    padding: 30px 0;
+}
+#banner h2{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 64px;
+    color: #353535;
+}
+#banner p{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 18px;
+    color: #353535;
+}
+#banner .btns a:first-child{
+    background-color: #FFCC00;
+    color: white;
+    padding: 16px 45px;
+    display: inline-flex;
+    align-items: center;
+    text-decoration:none;
+    border-radius: 20px;
+    line-height: 0;
+}
+#banner .btns a:first-child span{
+    margin-left: 12px;
+}
+#banner .btns a:last-child{
+    background-color: transparent;
+    outline:1px solid #353535 ;
+    color: #353535;
+    padding: 16px 35px;
+    display: inline-flex;
+    align-items: center;
+    text-decoration:none;
+    border-radius: 20px;
+    line-height: 0;
+    margin-left: 15px;
+}
+#banner .btns a:last-child span{
+    margin-left: 12px;
+}
+#about {
+    background-color:#FFCC00;
+}
+#about .container{
+    position: relative;
+}
+#about .contains h2{
+    font-family:var(--second-family);
+    font-weight:700;
+    font-size: 50px;
+    color: #353535;
+}
+#about .contains p{
+    font-family:var(--font-family);
+    font-weight:400;
+    font-size: 20px;
+    line-height:190%;
+    color: #353535;
+}
+#about .contains a {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 180%;
+    color: #353535;
+    text-decoration:none;
+    outline: 1px solid #353535;
+    padding: 17px 44px;
+    display: inline-block;
+    border-radius: 20px;
+}
+#about .contains a:hover{
+    background-color:white;
+    color: #FFCC00;
+    outline:none;
+}
+#about .ellipse{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+.box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 23%;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width:
+}
+#branding {
+    margin-top: 100px;
+    background-color:#FFCC00;
+}
+#branding .container{
+    position: relative;
+}
+#branding .contains h2{
+    font-family:var(--second-family);
+    font-weight:700;
+    font-size: 50px;
+    color: #353535;
+}
+#branding .contains p{
+    font-family:var(--font-family);
+    font-weight:400;
+    font-size: 20px;
+    line-height:190%;
+    color: #353535;
+}
+#branding .contains a {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 180%;
+    color: #353535;
+    text-decoration:none;
+    outline: 1px solid #353535;
+    padding: 17px 44px;
+    display: inline-block;
+    border-radius: 20px;
+}
+#branding .contains a:hover{
+    background-color:white;
+    color: #FFCC00;
+    outline:none;
+}
+#design{
+    padding:100px 0;
+}
+#design .small_box{
+    box-shadow: 0 4px 30px 0 rgba(0,0,0,0.08);
+    background: #fff;
+    padding: 17px;
+    border-radius: 20px;
+}
+#design .small_box h5{
+    font-family: var(--font-family); 
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 180%;
+    color: #353535;
+    margin-bottom: 0;
+}
+#design .small_box p{
+    font-family: var(--font-family); 
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 180%;
+    color: #353535;
+}
+#design h4{
+    font-family: var(--second-family); 
+    font-weight: 700;
+    font-size: 50px;
+    text-align: right;
+    color: #353535;
+
+}
+#design .details p{
+    font-family: var(--font-family); 
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 190%;
+    text-align: right;
+    color: #353535;
+}
+#design .count h3{
+    font-family: var(--second-family); 
+    font-weight: 700;
+    font-size: 40px;
+    text-align: right;
+    color: #353535;
+}
+#design .count span{
+    font-family: var(--font-family); 
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 180%;
+    color: #353535;
+
+}
